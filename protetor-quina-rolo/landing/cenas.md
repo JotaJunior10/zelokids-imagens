@@ -5,3 +5,5 @@
 - 02/12 · Roteiro aprovado pelo dono ("Pode seguir").
 - 02/12 · Animações: 02 sem→com (fusão 1,5 s, segura 2,6 s, volta), 03 zoom lento na quina preta (5 s + 1,5 s pausa), 05 passos cortar→colar→pronto (2,2 s cada + fusão 0,9 s). Fotos paradas: 01, 04, 06, 07, 08. Tudo WebP (fotos q90, animações q78, 720x900).
 - 02/12 · PRÉVIA v1 enviada. Ajustes antes do envio: números do bloco roxo sem quebrar no celular; botões com o CTA numa linha só (56 px).
+- 02/12 · PRÉVIA v2 (pedido do dono: melhorar o celular): no celular a foto vem sempre antes do texto e em formato quadrado; o bloco roxo tem foto 4:3 e os números logo abaixo do título; o "De perto" mostra as duas fotos lado a lado; a oferta virou compacta, com miniatura do rolo ao lado do preço; as especificações ficaram num card só. Botões com o verde do botão da loja (#10AC61, texto branco). Celular passou de 8.005 para 6.596 px; o PC não mudou.
+- 02/12 · v2 aprovada pelo dono; FINAL v2 gerado (mesmas URLs do commit a895c40).
